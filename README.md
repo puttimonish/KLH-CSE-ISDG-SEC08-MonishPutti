@@ -4,6 +4,7 @@
 # ISDG — Academic & Certification Portfolio
 
 ### KLH University · Computer Science and Engineering
+
 **Academic Year 2026–2027 | Section 08**
 
 ![University](https://img.shields.io/badge/University-KLH-8B0000?style=flat-square)
@@ -20,15 +21,18 @@
 
 ## 01 — Repository Overview
 
-This repository serves as an academic portfolio for the 
-ISDG curriculum at KLH University, documenting associated 
-coursework, learning outcomes, professional certifications, 
-and academic submissions.
+This repository serves as a dedicated academic and 
+certification portfolio for the ISDG curriculum at 
+KLH University.
 
-It maintains an organized record of learning undertaken 
-through Coursera as part of the university's academic 
-requirements, with an emphasis on sustainable development 
-and responsible innovation.
+It consolidates academic documentation, Coursera 
+certifications, and sustainability-focused learning 
+undertaken as part of the Bachelor of Technology 
+programme in Computer Science and Engineering.
+
+The repository reflects an interdisciplinary approach 
+to sustainable development, responsible innovation, 
+and continuous academic advancement.
 
 ---
 
@@ -49,109 +53,66 @@ and responsible innovation.
 
 ---
 
-## 03 — Course Information
+## 03 — Learning Objectives
 
-| Particular | Details |
-| :--- | :--- |
-| Course Title | [Official Coursera Course Title] |
-| Learning Platform | Coursera |
-| Course Provider | [University / Organization] |
-| Learning Mode | Online |
-| Course Category | Sustainable Development |
-| Certification Status | Pending Completion |
-| Academic Requirement | Mandatory |
-| Completion Date | To be updated |
+- Understand the fundamental principles of sustainable development.
+- Explore the United Nations Sustainable Development Goals.
+- Recognize contemporary environmental and societal challenges.
+- Understand environmental, social, and economic sustainability.
+- Explore responsible innovation and sustainable practices.
+- Develop critical thinking and interdisciplinary perspectives.
+- Connect academic knowledge with real-world applications.
 
 ---
 
-## 04 — Learning Objectives
+## 04 — Coursera Certifications
 
-The primary objectives of this academic initiative include:
+The certification directory is dedicated to official 
+Coursera credentials associated with the ISDG 
+academic curriculum.
 
-- Understanding the principles of sustainable development.
-- Exploring the United Nations Sustainable Development Goals.
-- Recognizing contemporary global sustainability challenges.
-- Understanding environmental, social, and economic responsibility.
-- Exploring sustainable and responsible innovation.
-- Developing an interdisciplinary perspective on sustainability.
-- Connecting academic knowledge with real-world applications.
+These credentials document structured online learning 
+and contribute to the student's academic and 
+professional development.
 
----
-
-## 05 — Coursera Certification
-
-This section is dedicated to the official course 
-completion certificate issued through Coursera.
-
-| Certification Details | Information |
-| :--- | :--- |
-| Certificate Holder | Putti Monish |
-| Issuing Platform | Coursera |
-| Certificate Type | Course Completion Certificate |
-| Certificate PDF | To be uploaded |
-| Credential Verification | To be updated |
-
-**Certificate Directory:**  
-[View Coursera Certifications](./Coursera%20Certifications/)
+[Access Coursera Certifications](./Coursera%20Certifications/)
 
 ---
 
-## 06 — Repository Structure
+## 05 — Academic Documentation
 
-```
-KLH-CSE-ISDG-SEC08-MonishPutti/
-│
-├── Coursera Certifications/
-│   ├── README.md
-│   └── Certificate.pdf
-│
-├── Documentation/
-│   └── Course_Completion_Report.pdf
-│
-└── README.md
-```
+This repository provides a centralized space for 
+maintaining academic records, course-related 
+documentation, certification credentials, and 
+supporting materials associated with the ISDG curriculum.
 
-The repository structure is designed to maintain clarity, 
-accessibility, and organized academic documentation.
+All documentation is organized to ensure accessibility, 
+clarity, and academic accountability.
 
 ---
 
-## 07 — Academic Submission
-
-- [x] Initialize academic repository
-- [x] Establish certification directory
-- [ ] Complete assigned Coursera course
-- [ ] Obtain official course completion certificate
-- [ ] Upload certificate to GitHub
-- [ ] Prepare academic course completion report
-- [ ] Submit repository link for faculty verification
-
----
-
-## 08 — Academic Integrity
+## 06 — Academic Integrity
 
 This repository is maintained exclusively for academic 
-documentation and personal learning purposes.
+documentation, educational purposes, and personal 
+learning development.
 
-All course materials, institutional references, and 
-certification credentials remain the intellectual property 
-of their respective owners.
-
-The certificates and supporting documents uploaded to 
-this repository are intended to represent authentic 
-academic achievements.
+All third-party course materials, institutional 
+references, and certification credentials remain 
+the intellectual property of their respective owners.
 
 ---
 
-## 09 — Maintainer
+## 07 — Maintainer
 
-**Putti Monish**
+### Putti Monish
 
-B.Tech — Computer Science and Engineering  
-KLH University | Section 08  
-Academic Year 2026–2027
+**Bachelor of Technology — Computer Science and Engineering**
 
-GitHub: [@puttimonish](https://github.com/puttimonish)
+KLH University  
+Section 08 | Academic Year 2026–2027
+
+[GitHub Profile](https://github.com/puttimonish)
 
 ---
 
